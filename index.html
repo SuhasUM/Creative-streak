@@ -361,6 +361,21 @@
       #portfolio .gallery:not(.single-work) .work img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover!important;object-position:center;background:transparent}
       #portfolio .gallery:not(.single-work) .work .work-info{min-height:0;padding:11px;background:linear-gradient(transparent,rgba(0,0,0,.78))}
     }
+    /* Archive chapters on phones are content-led, not fixed-height desktop slides. */
+    @keyframes mobileArchiveSpin{to{transform:rotate(360deg)}}
+    @media (max-width:700px){
+      #archive .collection-reel{margin-top:20px}
+      #archive .collection-chapter{display:flex!important;flex-direction:column;align-items:stretch;justify-content:flex-start;height:auto!important;min-height:0!important;padding:30px 18px 22px!important;gap:24px;overflow:hidden}
+      #archive .chapter-copy{position:relative!important;z-index:5;order:1;max-width:100%!important;padding:0!important;margin:0!important}
+      #archive .chapter-copy h3{font-size:clamp(2.8rem,14vw,4rem);margin:13px 0 14px}
+      #archive .chapter-copy p{max-width:100%;font-size:14px;margin-bottom:18px}
+      #archive .wall-canvas,#archive .table-feature-art,#archive .object-grid,#archive .frame-stack,#archive .spirit-disc,#archive .gear-cutouts,#archive .finale-grid{position:relative!important;inset:auto!important;right:auto!important;bottom:auto!important;left:auto!important;top:auto!important;order:2;flex:none;margin:0 auto;transform:none!important}
+      #archive .wall-canvas{width:100%;height:300px;border-radius:4px;overflow:hidden}
+      #archive .table-feature-art{width:100%;aspect-ratio:1.12;height:auto}
+      #archive .object-grid,#archive .frame-stack,#archive .gear-cutouts{width:100%;height:300px}
+      #archive .spirit-disc{width:min(280px,78vw);height:min(280px,78vw);opacity:1!important;animation:mobileArchiveSpin 60s linear infinite!important}
+      #archive .finale-grid{width:100%;height:auto;aspect-ratio:1.12;padding:0;gap:7px}
+    }
     @media(max-width:560px){.footer .shell{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.footer .footer-credit,.footer .footer-copyright{justify-self:auto;text-align:left}}
   </style>
 </head>
