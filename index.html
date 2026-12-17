@@ -354,6 +354,13 @@
       .navlinks{margin-left:clamp(245px,19vw,300px);gap:clamp(17px,2vw,30px)}
       .nav-actions{margin-left:auto;padding-right:16px;gap:13px}
     }
+    /* Mobile portfolio: every result uses one tidy, even grid—no staggered or empty rows. */
+    @media (max-width:700px){
+      #portfolio .gallery:not(.single-work),#portfolio .gallery.filtered-work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;grid-auto-rows:auto;align-items:stretch;gap:10px;padding:0!important;background:transparent;border:0}
+      #portfolio .gallery:not(.single-work) .work,#portfolio .gallery:not(.single-work) .work.wide,#portfolio .gallery:not(.single-work) .work.tall{display:block;grid-column:auto!important;grid-row:auto!important;width:100%!important;height:auto!important;min-width:0;margin:0!important;aspect-ratio:1/1.12!important;overflow:hidden;background:#e8e3da;border:0}
+      #portfolio .gallery:not(.single-work) .work img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover!important;object-position:center;background:transparent}
+      #portfolio .gallery:not(.single-work) .work .work-info{min-height:0;padding:11px;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+    }
     @media(max-width:560px){.footer .shell{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.footer .footer-credit,.footer .footer-copyright{justify-self:auto;text-align:left}}
   </style>
 </head>
